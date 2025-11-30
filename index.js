@@ -109,16 +109,17 @@ let square = (x) => x ** 2;
 
 ///////////////// 10 /////////////////////
 
-function objectToString({ obj = { name: "Wessam", age: 20 } } = {}) {
-  console.log(`My name is ${obj.name}, I am ${obj.age} years old`);
+function objectToString({ name, age } = {}) {
+  return `My name is ${name}, I am ${age} years old`;
 }
-// objectToString({obj:{age:25, name:"Ahmed"}});
+//const person = { name: "Ahmed", age: 25 };
+//console.log(objectToString( person ));
 
 ///////////////// 11 /////////////////////
 
-let sum = ({ x = 2, y = 3 } = {}) => x + y;
+let sum = (...num) => num.reduce((total, n) => total + n, 0);
 
-// console.log(sum({ x: 5, y: 10 }));
+// console.log(sum( 5, 10, 15));
 
 //////////////// 12 /////////////////////
 
@@ -157,7 +158,7 @@ function splitSentence({ str = "Hello World" } = {}) {
 
 // For each vs For of
 
-//For each : callback function for each element in array
+//For each : callback function for each element in an array that doesn't await, async,break, or continue.
 //For of : loop through iterable objects
 
 function forEachVsForOf() {
@@ -191,8 +192,8 @@ function hoistingAndTDZ() {
 
 // === vs ==
 
-// === checks for  value and type 
-// == checks for value only 
+// === checks for  value and type
+// == checks for value only
 
 ////////////////// 4 /////////////////////
 
@@ -200,12 +201,9 @@ function hoistingAndTDZ() {
 
 // importance in asynchronous code: Manages errors in async operations, preventing unhandled rejections and allowing better error handling.
 
-
 ////////////////// 5 /////////////////////
 
-//  type conversion vs coercion 
+//  type conversion vs coercion
 // Type conversion is the manual conversion of data from one type to another using Number(), String(),... .
 // Type coercion is conversion done by JavaScript automatically during operations involving different data types.Ex: "5" == 5; is true as "5" is coerced to number 5.
-
-
 
